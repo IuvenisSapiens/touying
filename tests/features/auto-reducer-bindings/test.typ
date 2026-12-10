@@ -8,7 +8,7 @@
 )
 
 == Test Cetz
-#import "@preview/cetz:0.5.2"
+#import "@preview/cetz:0.5.3"
 #touying-reduce(cetz, {
   import cetz.draw: *
 
@@ -42,7 +42,7 @@
 })
 
 == Test Fletcher
-#import "@preview/fletcher:0.5.8" as fletcher: *
+#import "@preview/fletcher:0.6.0" as fletcher: *
 #touying-reduce(
   fletcher,
   node-stroke: .1em,
